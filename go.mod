@@ -23,6 +23,7 @@ require (
 	github.com/hashicorp/go-plugin v1.8.0
 	github.com/hashicorp/hcl/v2 v2.25.0
 	github.com/hashicorp/nomad/api v0.0.0-20251112085157-4f01f1455f20
+	github.com/huxunpei/nomad-autoscaler-tencent v0.1.1
 	github.com/mitchellh/cli v1.1.5
 	github.com/mitchellh/copystructure v1.2.0
 	github.com/mitchellh/go-homedir v1.1.0
@@ -31,6 +32,8 @@ require (
 	github.com/prometheus/common v0.72.0
 	github.com/shoenig/test v1.13.2
 	github.com/stretchr/testify v1.12.1
+	github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/as v1.3.173
+	github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/common v1.3.183
 	github.com/zclconf/go-cty v1.19.0
 	golang.org/x/text v0.43.0
 	golang.org/x/time v0.16.0
@@ -121,6 +124,7 @@ require (
 	github.com/shopspring/decimal v1.3.1 // indirect
 	github.com/sony/gobreaker/v2 v2.4.0 // indirect
 	github.com/spf13/cast v1.5.0 // indirect
+	github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/cvm v1.3.183 // indirect
 	github.com/tv42/httpunix v0.0.0-20150427012821-b75d8614f926 // indirect
 	github.com/youmark/pkcs8 v0.0.0-20240726163527-a2c0da244d78 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
